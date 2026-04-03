@@ -1,0 +1,61 @@
+{
+"compilerOptions": {
+/* Версия JS, в которую компилируется TS */
+"target": "ES2022",
+
+/* Тип модулей для Node 20+ */
+"module": "NodeNext",
+
+/* Как TS ищет файлы при import */
+"moduleResolution": "NodeNext",
+
+/* папка исходников */
+"rootDir": "src",
+
+/* куда компилируется JS */
+"outDir": "dist",
+
+/* строгая типизация */
+"strict": true,
+
+/* запрещает implicit any */
+"noImplicitAny": true,
+
+/* проверка null и undefined */
+"strictNullChecks": true,
+
+/* позволяет import commonjs пакетов */
+"esModuleInterop": true,
+
+/* позволяет default import */
+"allowSyntheticDefaultImports": true,
+
+/* позволяет импорт json */
+"resolveJsonModule": true,
+
+/* ускоряет компиляцию */
+"skipLibCheck": true,
+
+/* проверяет регистр файлов */
+"forceConsistentCasingInFileNames": true,
+
+/* нужно для ts-node / vite / next */
+"isolatedModules": true,
+
+/* типы node */
+"types": ["node"],
+
+/* алиасы импортов */
+"baseUrl": ".",
+
+"paths": {
+  "@/*": ["src/*"]
+}
+},
+
+/* какие файлы компилировать */
+"include": ["src"],
+
+/* какие игнорировать */
+"exclude": ["node_modules", "dist"]
+}
